@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="color-scheme" content="dark light">
+        <title>McModStats</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.purple.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header class="container centered">
+            <img src="logo.webp" alt="" style="max-width: 50vw; max-height: 20vh;">
+            <br><br>
+            <h1>Minecraft Mod & Modpack Statistics</h1>
+            <small>Counting Fabric, NeoForge & Forge projects on Modrinth & CurseForge</small>
+            <a href="https://github.com/lunofe/mcmodstats" class="github-corner" aria-label="View source on GitHub">
+                <svg width="80" height="80" viewBox="0 0 250 250" style="position:absolute;top:0;border:0;right:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#F740D2" />
+                            <stop offset="100%" stop-color="#9440F7" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M0 0 115 115 250 250V0Z" fill="url(#gradient)" />
+                    <path d="M134.4 103.2c-3.8-1.3-11.5-5.6-8.9-15.9 0 0 1.8-6.4-2.1-11 0 0-4.2-4.3-2.9 2.3 0 0 1.5 4.1-1.5 11 0 0-5.2 10.1 9.3 19.4" fill="#18041A" style="transform-origin:130px 106px" class="octo-arm" />
+                    <path d="M115 115c-.1.1 3.7 1.5 4.8.4l13.9-13.8c3.2-2.4 6.2-3.2 8.5-3-8.4-10.6-14.7-24.2 1.6-40.6 4.7-4.6 10.2-6.8 15.9-7 .6-1.6 3.5-7.4 11.7-10.9 0 0 4.7 2.4 7.4 16.1 4.3 2.4 8.4 5.6 12.1 9.2 3.6 3.6 6.8 7.8 9.2 12.2 13.7 2.6 16.2 7.3 16.2 7.3-3.6 8.2-9.4 11.1-10.9 11.7-.3 5.8-2.4 11.2-7.1 15.9-16.4 16.4-30 10-40.6 1.6.2 2.8-1 6.8-5 10.8L141 136.5c-1.2 1.2.6 5.4.8 5.3Z" fill="#18041A" />
+                </svg>
+            </a>
+        </header>
+        <hr>
+
+        <main class="container">
+            <article>
+                <h3>About</h3>
+                <p>I've built this website to be able to easily check which version is most popular for modding and modpacks, because I feel like after Mojang switched to smaller game drops in 1.21+, modders don't really agree on one version to mod anymore like 1.20.1, 1.16.5, 1.12.2, 1.7.10, etc.</p>
+            </article>
+            <article>
+                <h3>Data Sources</h3>
+                <p>The data is fetched from the public APIs of <a href="https://modrinth.com">Modrinth</a> and <a href="https://curseforge.com">CurseForge</a>. Modrinth's API is very fast and reliable, while CurseForge's API is quite slow and sometimes times out. Because of this, fetching data can take a while, especially if you select a wide range of Minecraft versions.</p>
+            </article>
+            <article>
+                <h3>Privacy</h3>
+                <p><b>Analytics Tool:</b> This website uses <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>, a privacy-focused web analytics service, to collect only aggregated usage and performance metrics for our site. Cloudflare's documentation (<a href="https://blog.cloudflare.com/free-privacy-first-analytics-for-a-better-web/">Cloudflare Blog: Free, Privacy-First Analytics for a Better Web</a>) confirms that this service "does not track individual end users" and gathers only minimal performance data. Typical data include total page views, load times, browser and device type breakdowns, visitor country, and related performance statistics (<a href="https://developers.cloudflare.com/web-analytics/">Cloudflare Developers Documentation</a>).</p>
+                <p><b>No Cookies or Personal Data:</b> Cloudflare Web Analytics does not use any cookies, local storage, or fingerprinting to track visitors. It explicitly does not log or retain personal identifiers (no IP addresses, names, emails, etc.). All analytics data are fully anonymized and reported in aggregate form only (<a href="https://developers.cloudflare.com/web-analytics/faq/">Cloudflare Web Analytics FAQ</a>).</p>
+                <p><b>Legal Basis:</b> I use these analytics to monitor and improve the website's performance and to satisfy my hunger for statistics. Because the collected data are anonymous and contain no personal information, I rely on legitimate interest in website administration. Under the GDPR, no additional user consent is required for this kind of privacy-preserving analytics service (<a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics Overview</a>).</p>
+            </article>
+        </main>
+
+        <footer class="centered verysmall">
+            <hr>
+            <p>
+                Not an official <i>Minecraft</i>, <i>Modrinth</i>, <i>CurseForge</i>, <i>Fabric</i>, <i>NeoForge</i> or <i>Forge</i> product or service. Not approved by or associated with <i>Mojang AB</i>, <i>Microsoft Corporation</i>, <i>Rinth, Inc.</i>, <i>Overwolf, Ltd.</i>, <i>FabricMC</i>, <i>NeoForged Foundation</i>, or <i>Forge Development LLC</i>.
+                <br>
+                All names, logos, product and service names, designs and slogans are the trademarks of their respective owners.
+                <br>
+                This website collects privacy-respecting analytics data using Cloudflare Web Analytics. No personal or identifying data is collected. <a href="about.html">Learn more</a>.
+            </p>
+        </footer>
+
+    </body>
+
+</html>
